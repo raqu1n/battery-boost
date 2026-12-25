@@ -9,14 +9,14 @@
   },
   "scripts": {
     "build": "tsc --project tsconfig.json",
-    "typecheck": "tsc --project tsconfig.json --noEmit && tsc --project tsconfig.test.json",
-    "lint": "eslint --ext .js,.ts .",
+    "typecheck": "tsc --project tsconfig.json --noEmit && tsc --project tsconfig.test.json && tsc --project tsconfig.tools.json --noEmit",
+    "lint": "node --experimental-strip-types node_modules/eslint/bin/eslint.js --flag unstable_native_nodejs_ts_config .",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "check:scripts": "bash -n scripts/build.sh && node --check scripts/check-upower.js",
+    "check:scripts": "bash -n scripts/build.sh",
     "check:schema": "glib-compile-schemas --strict --dry-run src/schemas",
     "check": "npm run check:scripts && npm run check:schema && npm run typecheck && npm run lint && npm run test:coverage",
-    "test:upower": "npm run build && gjs -m scripts/check-upower.js"
+    "test:upower": "tsc --project tsconfig.tools.json && gjs -m build-tools/scripts/check-upower.js"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

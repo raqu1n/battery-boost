@@ -4,7 +4,7 @@ import tseslint from 'typescript-eslint';
 
 export default defineConfig([
     {
-        ignores: ['build/**', 'coverage/**', 'dist/**', 'node_modules/**'],
+        ignores: ['build/**', 'build-tools/**', 'coverage/**', 'dist/**', 'node_modules/**'],
     },
     {
         files: ['**/*.ts'],
@@ -18,19 +18,6 @@ export default defineConfig([
                 argsIgnorePattern: '^_',
                 caughtErrorsIgnorePattern: '^_',
             }],
-        },
-    },
-    {
-        files: ['scripts/check-upower.js', 'eslint.config.js'],
-        extends: [js.configs.recommended],
-        languageOptions: {
-            ecmaVersion: 2023,
-            sourceType: 'module',
-            globals: {
-                console: 'readonly',
-                print: 'readonly',
-                printerr: 'readonly',
-            },
         },
     },
 ]);

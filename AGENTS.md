@@ -23,13 +23,13 @@ src/schemas/                    GSettings schema source
 ambient.d.ts                    GJS and GNOME Shell ambient types
 tests/                          Vitest tests and GNOME/GJS boundary mocks
 scripts/build.sh                Compile, validate schema, and package extension
-scripts/check-upower.js         Optional generated-proxy smoke test
+scripts/check-upower.ts         Optional generated-proxy smoke test
 .github/workflows/ci.yml        CI validation workflow
 package.json                    Development commands and dependencies
 tsconfig*.json                  Strict source and test TypeScript configuration
 vitest.config.ts                Test aliases and coverage thresholds
-eslint.config.js                Lint rules
-build/, coverage/, dist/        Generated and ignored output
+eslint.config.ts                Lint rules
+build/, build-tools/, coverage/, dist/        Generated and ignored output
 ```
 
 ## Runtime behavior and invariants

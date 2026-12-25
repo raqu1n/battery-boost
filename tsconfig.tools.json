@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "build-tools"
+  },
+  "include": ["ambient.d.ts", "scripts/**/*.ts"],
+  "exclude": ["build", "build-tools", "dist", "node_modules"]
+}

@@ -4,7 +4,7 @@ import {
     BATTERY_DEVICE_TYPE,
     createUPowerDeviceProxy,
     createUPowerProxy,
-} from '../build/upower/proxies.js';
+} from '../src/upower/proxies.js';
 
 const cancellable = new Gio.Cancellable();
 

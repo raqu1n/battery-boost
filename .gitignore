@@ -1,5 +1,6 @@
 # Build artifacts
 build/
+build-tools/
 coverage/
 dist/
 node_modules/
